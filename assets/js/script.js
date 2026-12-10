@@ -28,10 +28,17 @@ window.addEventListener('load', () => {
     document.querySelector('.popup-overlay').addEventListener('click', closeLangaugePopup);
     document.querySelector('.language-popup-close').addEventListener('click', closeLangaugePopup);
 
-    document.querySelector('.open-call-popup').addEventListener('click', openCallPopup);
-    document.querySelector('.contacts-popup').addEventListener('click', (e) => {
-        if (e.target === e.currentTarget) closeCallPopup();
-    });
+    const openCallPopupBtn = document.querySelector('.open-call-popup');
+    if (openCallPopupBtn) {
+        openCallPopupBtn.addEventListener('click', openCallPopup);
+    }
+    
+    const contactsPopup = document.querySelector('.contacts-popup');
+    if (contactsPopup) {
+        contactsPopup.addEventListener('click', (e) => {
+            if (e.target === e.currentTarget) closeCallPopup();
+        });
+    }
 
     document.addEventListener('click', (e) => {
         const btn = e.target.closest('.action-btn');
