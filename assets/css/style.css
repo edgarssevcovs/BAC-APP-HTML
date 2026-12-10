@@ -558,7 +558,7 @@ p.benefit-desc {
 
 .grid-item {
     display: flex;
-    height: 152px;
+    min-height: 152px;
     padding: 16px;
     background-color: rgba(161, 137, 247, 0.22);
     border-radius: 20px;
